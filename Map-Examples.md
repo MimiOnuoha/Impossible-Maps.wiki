@@ -1,4 +1,4 @@
-## Resources and Inspiration
+## Geographic Inspiration
 
 This space will eventually be populated with examples of interesting maps, geometries, or space-based investigations. I'll be adding to this list up until the end of the semester, so keep an eye on it! 
 
