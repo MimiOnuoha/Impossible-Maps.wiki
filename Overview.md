@@ -4,7 +4,7 @@
 
 Maps are political. They are also artistic, scientific, and prescriptive: they aim to  represent and shape the world. 
 
-For *Big Maps*, a group of Olin students will be investigating artistic explorations of mapping and geography. They will work alongside young people from Sisters Unchained, Urbano Project, and Hyde Square Task Force and create geographic data and map-based art pieces that respond to questions around mapping.
+For *Big Maps*, a group of Olin students will investigate artistic explorations of mapping and geography. They will work alongside young people from Sisters Unchained, Urbano Project, and Hyde Square Task Force and create geographic data and map-based art pieces that respond to questions around mapping.
 
 All four groups —the young people from Olin, Sisters Unchained, Urbano Project, and Hyde Square Task Force will respond to a series of questions around mapping, space, and geography. These questions can be collectively generated, but for ease I have provided example starting places below. The Olin students will then use the responses to these questions, alongside reading and material from class, to create map-based art pieces that they will present at the ISGM. 
 
