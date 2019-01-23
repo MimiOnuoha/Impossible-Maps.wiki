@@ -4,6 +4,11 @@ This space will eventually be populated with examples of interesting maps, geome
 
 This is an edit-able page, so feel free to add works that you're mulling over or that resonate with you. They could prove useful to your fellow classmates. 
 
+### Out in the Wild
+Examples coming soon, feel free to add your own! 
+
+
+### From former students
 - [Degrees of Separation](https://cvalenzuela.github.io/Degrees-of-Separation/) shows a satellite map of Manhattan and overlays it with satellite images from different cities in Syria destroyed by war. This project aims to explore how we perceive spatial information and maps based on our previous knowledge of a place.(Cristobal Valenzuela)
 
 - [Satellite Alphabet](https://cvalenzuela.github.io/satellite-alphabet/), an interactive web experiment that creates a satellite-image based typography. (No image provided; click link to view project online)
