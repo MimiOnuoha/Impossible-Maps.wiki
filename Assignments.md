@@ -4,4 +4,4 @@
 
 ### Week 1 (Jan 23)
 - Seungin Lyu --  [Link to Week 1 Assignment](https://seungin-lyu.com/hello-world-impossible-maps/)
-- Adam Novotny -- [Link to Week 1 Assignment](https://impossible-maps.labseven.space/2019/week-one/)
+- Adam Novotny -- [Link to Week 1 Assignment](https://impossible-maps.netlify.com/2019/week-one/)
