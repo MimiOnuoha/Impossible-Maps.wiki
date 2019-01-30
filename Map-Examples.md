@@ -7,6 +7,7 @@ This is an edit-able page, so feel free to add works that you're mulling over or
 ### Out in the Wild
 Examples coming soon, feel free to add your own! 
 
+- [Postcards from Google Earth](http://www.postcards-from-google-earth.com/) is a series of postcards of weird interpolation/photostitching artefacts from satellite images that result in some really fascinating landscapes. Clement Valla, the artist, does a lot of interesting map-adjacent spatial work.
 
 ### From former students
 - [Degrees of Separation](https://cvalenzuela.github.io/Degrees-of-Separation/) shows a satellite map of Manhattan and overlays it with satellite images from different cities in Syria destroyed by war. This project aims to explore how we perceive spatial information and maps based on our previous knowledge of a place.(Cristobal Valenzuela)
