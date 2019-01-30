@@ -8,3 +8,4 @@
 - Athmika Senthilkumar -- [Link to Week 1 Assignment](https://athmika.github.io/Impossible-Maps-Blog/)
 - Apurva Raman --  [Link to Week 1 Assignment](https://apurvaraman.github.io/maps/introductions)
 - Sam Daitzman -- [Link to Week 1 Assignment](https://sdaitzman.github.io/impossible-maps-blog/week-1/)
+- Ana Krishnan -- [Link to Week 1 Assignment](https://askrishnan.github.io/)
