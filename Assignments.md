@@ -4,7 +4,7 @@
 
 ### Week 1 (Jan 23)
 - Seungin Lyu --  [Link to Week 1 Assignment](https://seungin-lyu.com/hello-world-impossible-maps/)
-- Adam Novotny -- [Link to Week 1 Assignment](https://impossible-maps.netlify.com/2019/week-one/)
+- Adam Novotny -- [Link to Week 1 Assignment](https://impossible-maps.labseven.space/2019/week-one/)
 - Athmika Senthilkumar -- [Link to Week 1 Assignment](https://athmika.github.io/Impossible-Maps-Blog/)
 - Apurva Raman --  [Link to Week 1 Assignment](https://apurvaraman.github.io/maps/introductions)
 - Sam Daitzman -- [Link to Week 1 Assignment](https://sdaitzman.github.io/impossible-maps-blog/week-1/)
