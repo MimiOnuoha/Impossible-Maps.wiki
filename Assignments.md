@@ -12,3 +12,4 @@
 
 ### Week 2 (Feb 6)
 - Seungin Lyu -- [Link to Week 2 Assignment](https://seungin-lyu.com/impossible-maps-the-power-of-labels/)
+- Adam Novotny -- [Link to Week 2 Assignment](https://impossible-maps.labseven.space/2019/week-two/)
