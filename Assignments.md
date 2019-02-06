@@ -14,3 +14,4 @@
 - Seungin Lyu -- [Link to Week 2 Assignment](https://seungin-lyu.com/impossible-maps-the-power-of-labels/)
 - Adam Novotny -- [Link to Week 2 Assignment](https://impossible-maps.labseven.space/2019/week-two/)
 - Sam Daitzman -- [Link to Week 2 Assignment](https://sdaitzman.github.io/impossible-maps-blog/week-2/)
+- Apurva Raman -- [Link to Week 2 Assignment](https://apurvaraman.github.io/maps/perils)
