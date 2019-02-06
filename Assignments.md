@@ -11,4 +11,4 @@
 - Ana Krishnan -- [Link to Week 1 Assignment](https://askrishnan.github.io/)
 
 ### Week 2 (Feb 6)
-- Seungin Lyu -- [Link to Week 1 Assignment](https://seungin-lyu.com/impossible-maps-the-power-of-labels/)
+- Seungin Lyu -- [Link to Week 2 Assignment](https://seungin-lyu.com/impossible-maps-the-power-of-labels/)
