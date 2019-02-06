@@ -9,3 +9,6 @@
 - Apurva Raman --  [Link to Week 1 Assignment](https://apurvaraman.github.io/maps/introductions)
 - Sam Daitzman -- [Link to Week 1 Assignment](https://sdaitzman.github.io/impossible-maps-blog/week-1/)
 - Ana Krishnan -- [Link to Week 1 Assignment](https://askrishnan.github.io/)
+
+### Week 2 (Feb 6)
+- Seungin Lyu -- [Link to Week 1 Assignment](https://seungin-lyu.com/impossible-maps-the-power-of-labels/)
