@@ -4,6 +4,15 @@ This space will eventually be populated with examples of interesting maps, geome
 
 This is an edit-able page, so feel free to add works that you're mulling over or that resonate with you. They could prove useful to your fellow classmates. 
 
+### Class Examples
+ - [Avoidance Maps](https://urbanomnibus.net/2017/07/what-do-you-avoid-where-do-you-belong/)
+ - [Greenland Wooden Maps](https://www.atlasobscura.com/articles/greenland-wooden-maps-ammassalik)
+ - [Sound Maps](https://www.manchesteropenhive.com/view/9781526122520/9781526122520.00011.xml)
+ - [Perkins School Maps for the Blind](https://www.atlasobscura.com/articles/tactile-maps-blind-geography)
+ - [Marshall Island Sticks and Shells](https://www.atlasobscura.com/articles/how-marshall-islanders-navigated-the-sea-using-only-sticks-and-shells)
+ - [Detroit Geographical Expedition](http://jacket2.org/commentary/william-bunge-dgei-radical-cartography)
+
+
 ### Out in the Wild
 Examples coming soon, feel free to add your own! 
 
