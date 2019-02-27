@@ -15,3 +15,8 @@
 - Adam Novotny -- [Link to Week 2 Assignment](https://impossible-maps.labseven.space/2019/week-two/)
 - Sam Daitzman -- [Link to Week 2 Assignment](https://sdaitzman.github.io/impossible-maps-blog/week-2/)
 - Apurva Raman -- [Link to Week 2 Assignment](https://apurvaraman.github.io/maps/perils)
+
+### Week 4?
+- Seungin Lyu 
+ -- [Link to Part 1](https://seungin-lyu.com/impossible-maps-insights-into-communitry-group-responses/)
+ -- [Link to Part 2](https://seungin-lyu.com/impossible-maps-spaces-people-and-counter-mapping/)
