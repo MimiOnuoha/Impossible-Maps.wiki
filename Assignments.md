@@ -24,5 +24,5 @@
 - Adam Novotny
  -- [Link to Part 1](https://impossible-maps.labseven.space/2019/week-four-pt-1/)
  -- [Link to Part 2](https://impossible-maps.labseven.space/2019/week-four-pt-2/)
-- Apurva Raman -- [Link to parts 1 and 2](https://apurvaraman.github.io/maps/isg
+- Apurva Raman -- [Link to parts 1 and 2](https://apurvaraman.github.io/maps/isg)
 - Athmika -- [Link to parts 1 and 2](https://athmika.github.io/Impossible-Maps-Blog/reflections/2019/02/27/Reflection(Week4).html)
