@@ -20,11 +20,10 @@
 - Seungin Lyu 
  -- [Link to Part 1](https://seungin-lyu.com/impossible-maps-insights-into-communitry-group-responses/)
  -- [Link to Part 2](https://seungin-lyu.com/impossible-maps-spaces-people-and-counter-mapping/)
-
 - Adam Novotny
  -- [Link to Part 1](https://impossible-maps.labseven.space/2019/week-four-pt-1/)
  -- [Link to Part 2](https://impossible-maps.labseven.space/2019/week-four-pt-2/)
 - Apurva Raman -- [Link to parts 1 and 2](https://apurvaraman.github.io/maps/isg)
 - Athmika -- [Link to parts 1 and 2](https://athmika.github.io/Impossible-Maps-Blog/reflections/2019/02/27/Reflection(Week4).html)
 - Ana -- [Link to parts 1 and 2](https://askrishnan.github.io/blog4.html)
-- Sam - [Link to parts 1 and 2](https://sdaitzman.github.io/impossible-maps-blog/week-4/)
+- Sam -- [Link to parts 1 and 2](https://sdaitzman.github.io/impossible-maps-blog/week-4/)
